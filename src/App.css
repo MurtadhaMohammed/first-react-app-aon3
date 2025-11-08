@@ -1,0 +1,69 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  color: #7A90BB;
+}
+
+body{
+  background-color: #161C27;
+}
+
+.main-card{
+  width: 1000px;
+  height: 500px;
+  border-radius: 24px;
+  border: 12px solid #242C3D;
+  background-color: #111620;
+  margin: auto;
+  margin-top: 20vh;
+}
+
+.main-card-content{
+  margin: 100px;
+}
+
+.main-card-content h2{
+  margin-top: 16px;
+}
+
+.main-card .search-box{
+  height: 80px;
+  border-radius: 8px;
+  border: 1px solid #242C3D;
+  background-color: #161C27;
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.main-card .search-box input{
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #7A90BB;
+  font-size: 16px;
+}
+
+.main-card .search-box .search-icon{
+  width: 40px;
+  height: 40px;
+  margin: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+input::placeholder {
+  color: #7A90BB; /* your desired color */
+  opacity: 0.6;  
+}
+
+.tags-list{
+  margin-top: 20px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,11 @@
+.ui-tag {
+  background-color: #2a3a54;
+  height: 44px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 0px 16px;
+  cursor: pointer;
+}
